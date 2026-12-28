@@ -1,5 +1,7 @@
 # Smart Vehicle Maintenance Intelligence System (SVMIS) 🚗💨
 
+[![CI](https://github.com/harshith1432/Smart-Vehicle-Maintenance/actions/workflows/ci.yml/badge.svg)](https://github.com/harshith1432/Smart-Vehicle-Maintenance/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python](https://img.shields.io/badge/python-3.12-blue.svg)
+
 [![Python Version](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/)
 [![Flask Version](https://img.shields.io/badge/flask-3.0%2B-lightgrey)](https://flask.palletsprojects.com/)
 [![Database](https://img.shields.io/badge/database-PostgreSQL-green)](https://www.postgresql.org/)
